@@ -1,3 +1,10 @@
+## Mai 18th
+
+- Convert jupyter notebook to python base, automated pipeline with online logging 
+- use resnet 18 model
+- Presentation - problem statement and why is it important?(always image in the first slide)
+- Work on the literate review(loss functions and datasets)
+
 ## Mai 15th 
 
 * Dataset for Keypoint detection 
