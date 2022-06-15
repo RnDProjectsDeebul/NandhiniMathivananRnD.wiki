@@ -1,3 +1,7 @@
+## June 8
+1. Report on survey of papers
+2. logging 
+
 ## May 12 
 
 ### Feedback
