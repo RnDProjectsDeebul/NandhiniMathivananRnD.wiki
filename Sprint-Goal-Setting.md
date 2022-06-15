@@ -1,4 +1,4 @@
-## June 15
+## June 15th
 1. Use cluster
 2. Try gaussian NLL loss
 3. Try different dataset
@@ -6,19 +6,19 @@
 
 ## Mai 18th
 
-- Convert jupyter notebook to python base, automated pipeline with online logging 
-- use resnet 18 model
-- Presentation - problem statement and why is it important?(always image in the first slide)
-- Work on the literate review(loss functions and datasets)
+1. Convert jupyter notebook to python base, automated pipeline with online logging 
+2. use resnet 18 model
+3. Presentation - problem statement and why is it important?(always image in the first slide)
+4. Work on the literate review(loss functions and datasets)
 
 ## Mai 15th 
 
-* Dataset for Keypoint detection 
+1. Dataset for Keypoint detection 
     * Facial keypoint recognition
     * Download it and run an inference on this dataset using already available model
-* Model 
-    * Resent 18 
+2. Model 
+    * Resnet 18 
 
-* Draft of proposal 
+3. Draft of proposal 
 
 
