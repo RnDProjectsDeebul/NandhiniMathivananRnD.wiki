@@ -1,3 +1,8 @@
+##July 20th
+1. Plotting 
+2. comparing laplacian and gaussian
+3.Report
+4. Research question for mid term
 ## June 15th
 1. Use cluster
 2. Try gaussian NLL loss
