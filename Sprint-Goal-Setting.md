@@ -1,5 +1,5 @@
-##July 20th
-1. Plotting 
+## July 20th
+1. Plotting on qualitative analysis
 2. comparing laplacian and gaussian
 3. Report
 4. Research question for mid term
