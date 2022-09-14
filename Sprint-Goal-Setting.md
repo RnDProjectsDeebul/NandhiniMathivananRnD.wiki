@@ -4,6 +4,7 @@
   * compare UE of Gaussian, Laplace and Cauchy methods
   * Survey on metrics
 3. Python pipeline 
+4. RObustness study and OOD
 
 ## July 20th
 1. Plotting on qualitative analysis
