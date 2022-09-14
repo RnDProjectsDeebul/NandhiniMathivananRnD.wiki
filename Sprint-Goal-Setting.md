@@ -1,3 +1,10 @@
+##August 15th
+1. Use evidential loss
+2. midterm report with two research questions
+  * compare UE of Gaussian, Laplace and Cauchy methods
+  * Survey on metrics
+3. Python pipeline 
+
 ## July 20th
 1. Plotting on qualitative analysis
 2. comparing laplacian and gaussian
