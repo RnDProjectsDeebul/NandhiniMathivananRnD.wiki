@@ -1,4 +1,14 @@
-##August 15th
+## Jan 15th
+1. Robustness study-OOD
+2. Adversarial attack 
+3. Adversarial training
+
+## Dec 15th
+1. plot uncertainty for top and low 5 confidence
+
+
+
+## August 15th
 1. Use evidential loss
 2. midterm report with two research questions
   * compare UE of Gaussian, Laplace and Cauchy methods
