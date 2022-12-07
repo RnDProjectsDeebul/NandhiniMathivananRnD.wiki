@@ -4,7 +4,7 @@
 3. Adversarial training
 
 ## Dec 15th
-1. plot uncertainty for top and low 5 confidence
+1. plot uncertainty for all loss functions
 
 
 
